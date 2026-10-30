@@ -1,7 +1,7 @@
 # Repertoire-Equipe-1
 # <FGF(FEEL GOOD FASHION)>
 
-> Une gamme de vêtement basé sur des messages positifs, amusant et humoristiques pour faire remonter le moral.
+> Une gamme de vêtement basé sur des messages positifs, amusant et humoristiques 
 
 ![Aperçu du projet](./images/screenshot.png)
 
@@ -22,7 +22,7 @@
 
 ## 🚀 À propos du projet
 
-Expliquez ici l'objectif de votre projet, le problème qu'il résout et ce qui vous a motivé à le créer.
+On veut promouvoir la confortabilité, l'expression de soi, la confiance en soi pour les personnes. Notre marque vise à faire remonter le moral. On a été inspiré, puisque plusieurs personnes souffrent de problèmes en santé mentale, donc on veut aider d'une manière originale et dans l'ère du temps.
 
 ---
 
