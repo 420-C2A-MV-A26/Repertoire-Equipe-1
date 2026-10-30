@@ -1,7 +1,7 @@
 # Repertoire-Equipe-1
-# <Nom du Projet>
+# <FGF(FEEL GOOD FASHION)>
 
-> Brève description de votre projet en une ou deux phrases (ex: Une application web de gestion de tâches collaborative construite avec React et Node.js).
+> Une gamme de vêtement basé sur des messages positifs, amusant et humoristiques pour faire remonter le moral.
 
 ![Aperçu du projet](./images/screenshot.png)
 
