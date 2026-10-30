@@ -1,5 +1,4 @@
 # Repertoire-Equipe-1
-# Repertoire-Equipe-1
 # <Nom du Projet>
 
 > Brève description de votre projet en une ou deux phrases (ex: Une application web de gestion de tâches collaborative construite avec React et Node.js).
