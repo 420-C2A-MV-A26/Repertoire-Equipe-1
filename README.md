@@ -22,43 +22,57 @@
 
 ## 🚀 À propos du projet
 
-On veut promouvoir la confortabilité, l'expression de soi, la confiance en soi pour les personnes. Notre marque vise à faire remonter le moral. On a été inspiré, puisque plusieurs personnes souffrent de problèmes en santé mentale, donc on veut aider d'une manière originale et dans l'ère du temps.
-
+FGF (Feel Good Fashion) est une marque de vêtements qui vise à promouvoir le bien-être, la confiance en soi et l'expression de soi à travers des messages positifs, amusants et motivants imprimés sur les vêtements. L'objectif est d'apporter un sourire aux gens et de contribuer, à notre manière, à sensibiliser à l'importance de la santé mentale.
+Notre projet a été inspiré par l'importance grandissante de la santé mentale dans notre société. Nous voulons contribuer de façon originale et moderne en créant des vêtements qui diffusent de la bonne humeur.
 ---
 
 ## ✨ Fonctionnalités
 
-
+- Présentation de la marque FGF
+- Affichage des collections de vêtements
+- Design moderne et attrayant
+- Navigation simple 
+- Site adapté aux ordinateurs et appareils mobiles
 ---
 
 ## 🛠️ Technologies utilisées
-
+Figma; IA ; Visual codes
 
 ---
 
 ## ⚙️ Figma
 Design
-Couleurs
-Font
+Couleurs: Header (en-tête) : #EBC6F8 ;  
+          Pied de page (footer) : #EBC6F8
 
+Police utilisée : Original Surfer
 
+Conception de l'interface utilisateur
 ## 📦 IA
 
+Génération d'idées de slogans et de messages positifs.
+Aide à la rédaction des textes du projet.
+Support dans le processus créatif et le design.
 
+## 💻 Visual Studio Code
+Développement du site Web
+Écriture du code HTML, CSS et JavaScript
+Gestion et modification des fichiers du projet
 
 ## 💡 Utilisation
 
-1. Ouvrez votre navigateur à l'adresse : 
-2. Connectez-vous avec les identifiants de test ou créez un nouveau compte.
-
+1.Ouvrir le site web dans un navigateur. 
+2.Parcourir les différentes catégories de vêtements.
+3.Consulter les détails des produits.
+4.Ajouter les articles souhaités au panier.
+5.Procéder à l'achat.
 ---
 
 ## 🤝 Contributeurs
-
-
-
+Darla Cristina Hernandez Espinoza et 
+Wesley Disna 
 ---
 
 ## 📄 Licence
-
+Projet académique réalisé dans le cadre du cours 420-C2A au Cégep Marie-Victorin. Utilisation à des fins éducatives uniquement
 
