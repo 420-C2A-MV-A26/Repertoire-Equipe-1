@@ -36,7 +36,7 @@ Notre projet a été inspiré par l'importance grandissante de la santé mentale
 ---
 
 ## 🛠️ Technologies utilisées
-Figma; IA ; Visual codes
+Figma; IA: Copilot et IA Figma ; Visual codes
 
 ---
 
@@ -49,7 +49,7 @@ Couleurs: Header (en-tête) : #EBC6F8 ;
 Police utilisée : Original Surfer
 
 Conception de l'interface utilisateur
-## 📦 IA
+## 📦 IA  Copilot et IA du figma
 
 Génération d'idées de slogans et de messages positifs.
 Aide à la rédaction des textes du projet.
