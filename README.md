@@ -50,6 +50,12 @@ Police utilisée : Original Surfer
 
 Conception de l'interface utilisateur
 ## 📦 IA  Copilot et IA du figma
+Prompts utilisée sur Figma:
+Prompts utilisés sur Figma:
+1. Peut tu me generer un logo pour ma page de vêtement svp
+2.Il faut que ça rentre sur mon header de 2227 x 154
+3.Crée moi une belle introduction sur ma page d'acceuil pour ma marque de vêtements crée en collaboration avec Darla
+
 
 Génération d'idées de slogans et de messages positifs.
 Aide à la rédaction des textes du projet.
