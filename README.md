@@ -41,7 +41,8 @@ Figma; IA ; Visual codes
 ---
 
 ## ⚙️ Figma
-Design
+Design 
+
 Couleurs: Header (en-tête) : #EBC6F8 ;  
           Pied de page (footer) : #EBC6F8
 
