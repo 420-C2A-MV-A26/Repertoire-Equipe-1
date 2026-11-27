@@ -1,7 +1,7 @@
 # Repertoire-Equipe-1
 # <FGF(FEEL GOOD FASHION)>
 
-> Une gamme de vêtement basé sur des messages positifs, amusant et humoristiques 
+> Une gamme de vêtement 
 
 ![Aperçu du projet](./images/screenshot.png)
 
