@@ -22,7 +22,7 @@
 
 ## 🚀 À propos du projet
 
-FGF (Feel Good Fashion) est une marque de vêtements qui vise à promouvoir le bien-être, la confiance en soi et l'expression de soi à travers des messages positifs, amusants et motivants imprimés sur les vêtements. L'objectif est d'apporter un sourire aux gens et de contribuer, à notre manière, à sensibiliser à l'importance de la santé mentale.
+FGF (Feel Good Fashion) est une marque de vêtements qui vise à promouvoir le bien-être, la confiance en soi et l'expression de soi à travers des vêtements de style loungewear et sportwear unisexe avec des couleurs calmes et appaisante . L'objectif est d'apporter un sourire aux gens et de contribuer, à notre manière, à sensibiliser à l'importance de la santé mentale.
 Notre projet a été inspiré par l'importance grandissante de la santé mentale dans notre société. Nous voulons contribuer de façon originale et moderne en créant des vêtements qui diffusent de la bonne humeur.
 ---
 
