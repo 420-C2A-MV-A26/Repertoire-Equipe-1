@@ -48,6 +48,8 @@ Couleurs: Header (en-tête) : #EBC6F8 ;
 
 Police utilisée : Original Surfer
 
+https://www.figma.com/design/lztZM6ouIrhrGkXAdr5uUm/projet-webfinal?t=Mw4iFL1vczDLQb0A-1
+
 Conception de l'interface utilisateur
 ## 📦 IA  Copilot et IA du figma
 Prompts utilisée sur Figma:
