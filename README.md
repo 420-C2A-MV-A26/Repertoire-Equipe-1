@@ -58,6 +58,13 @@ Prompts utilisés sur Figma:
 2.Il faut que ça rentre sur mon header de 2227 x 154
 3.Crée moi une belle introduction sur ma page d'acceuil pour ma marque de vêtements crée en collaboration avec Darla
 
+Prompts utilisés sur Copilot:
+1.crée moi un fond pour mon site web de marque qui s'appel Feel Good Fashion
+2.j'ai besoin d'une image qui match avec mon header et pied de page violet/lila
+3.la marque est unisex, il y a trop de violet il faut que le fond soit plaisant a l'oeil et reposant change d'image de fond rend ça moins surchargée
+4.Crée moi des vêtements haut et bas de style loungewear et sportwear unisex en images séparer pour ma marque feel good fashion , couleurs calmes et appaisante , qui promouvoie le bien être et la confiance en soi
+5.
+
 
 Génération d'idées de slogans et de messages positifs.
 Aide à la rédaction des textes du projet.
