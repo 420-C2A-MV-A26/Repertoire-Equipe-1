@@ -65,10 +65,10 @@ Prompts utilisés sur Copilot:
 2.j'ai besoin d'une image qui match avec mon header et pied de page violet/lila
 3.la marque est unisex, il y a trop de violet il faut que le fond soit plaisant a l'oeil et reposant change d'image de fond rend ça moins surchargée
 4.Crée moi des vêtements haut et bas de style loungewear et sportwear unisex en images séparer pour ma marque feel good fashion , couleurs calmes et appaisante , qui promouvoie le bien être et la confiance en soi
-5.
+5.crée moi des vêtements de style loungewear et sportwear unisexe avec des couleurs calmes et appaisante; pas de couleurs trop sombre
+6.crée des image sur vetement couleurs accepté: lavande douce,vert sauge,crème , les autres c’est trop dépressif prend genre baby blue ou rose pale
 
-
-Génération d'idées de slogans et de messages positifs.
+Génération d'idées de slogans et de la gamme
 Aide à la rédaction des textes du projet.
 Support dans le processus créatif et le design.
 
