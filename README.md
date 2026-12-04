@@ -53,7 +53,7 @@ https://www.figma.com/design/lztZM6ouIrhrGkXAdr5uUm/projet-webfinal?t=Mw4iFL1vcz
 Conception de l'interface utilisateur
 ## 📦 IA  Copilot et IA du figma
 
-Prompts utilisés sur Figma:
+PROMPT UTILISÉ SUR AI FIGMA
 
 1. Peut tu me generer un logo pour ma page de vêtement svp
 
@@ -73,7 +73,7 @@ Prompts utilisés sur Figma:
 
 9.rédige moi une page à propos qui décrit un peu l'objectif de la marque qui est de  promouvoir le bien-être, la confiance en soi et l'expression de soi, L'objectif est d'apporter un sourire aux gens et de contribuer, à notre manière, à sensibiliser à l'importance de la santé mentale. L'idée vient d'une rencontre entre Wesley et Darla, deux étudiants du Cegep Marie-Victorin dépassés par la pression de la fin de session.
 
-Prompts utilisés sur Copilot:
+PROMPTS UTILISÉ SUR COPILOT = 
 1.crée moi un fond pour mon site web de marque qui s'appel Feel Good Fashion
 
 2.j'ai besoin d'une image qui match avec mon header et pied de page violet/lila
@@ -87,9 +87,9 @@ Prompts utilisés sur Copilot:
 6.crée des image sur vetement couleurs accepté: lavande douce,vert sauge,crème , les autres c’est trop dépressif prend genre baby blue ou rose pale
 
 
-AI GITHUB/COPILOT:
-1. À partir de la maquette Figma fournie, crée les pages HTML et CSS correspondantes.
+PORMPTS SUR AI GITHUBCOPILOT ACCÉDÉ PAR VISUAL CODE:
 
+1. À partir de la maquette Figma fournie, crée les pages HTML et CSS correspondantes.
 Respecte fidèlement les propriétés de style récupérées de Figma :
 - couleurs ;
 - typographies ;
@@ -104,7 +104,6 @@ Respecte fidèlement les propriétés de style récupérées de Figma :
 - alignements ;
 - largeur des colonnes ;
 - espacement entre les cartes.
-
 Utilise les valeurs Figma comme référence prioritaire plutôt que de les estimer visuellement.
 Crée un fichier HTML par page et un fichier CSS commun.
 Utilise une structure HTML simple et sémantique.
