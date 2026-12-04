@@ -63,6 +63,7 @@ Prompts utilisés sur Figma:
 6.raligne avec la nouvelle image et inscrit quil y a plusieurs couleur pour les differend modle
 7.non rajoute un truc qui va me permettre de cliquer et d'avoir les differente coueurs : rose pale, bleu pale, creme, vert sage, lila
 8.modifie les prix pour premier en vert : 70, mauve : 90 , les ensembl short 60, creme : 75, rose 80
+9.rédige moi une page à propos qui décrit un peu l'objectif de la marque qui est de  promouvoir le bien-être, la confiance en soi et l'expression de soi, L'objectif est d'apporter un sourire aux gens et de contribuer, à notre manière, à sensibiliser à l'importance de la santé mentale. L'idée vient d'une rencontre entre Wesley et Darla, deux étudiants du Cegep Marie-Victorin dépassés par la pression de la fin de session.
 
 Prompts utilisés sur Copilot:
 1.crée moi un fond pour mon site web de marque qui s'appel Feel Good Fashion
