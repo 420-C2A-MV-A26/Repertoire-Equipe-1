@@ -87,6 +87,32 @@ Prompts utilisés sur Copilot:
 6.crée des image sur vetement couleurs accepté: lavande douce,vert sauge,crème , les autres c’est trop dépressif prend genre baby blue ou rose pale
 
 
+AI GITHUB/COPILOT:
+1. À partir de la maquette Figma fournie, crée les pages HTML et CSS correspondantes.
+
+Respecte fidèlement les propriétés de style récupérées de Figma :
+- couleurs ;
+- typographies ;
+- tailles de police ;
+- poids des caractères ;
+- espacements ;
+- marges et paddings ;
+- dimensions des éléments ;
+- rayons des bordures ;
+- bordures ;
+- ombres ;
+- alignements ;
+- largeur des colonnes ;
+- espacement entre les cartes.
+
+Utilise les valeurs Figma comme référence prioritaire plutôt que de les estimer visuellement.
+Crée un fichier HTML par page et un fichier CSS commun.
+Utilise une structure HTML simple et sémantique.
+Le résultat doit être responsive tout en conservant le design de la maquette.
+
+2.Respecter la maquette figma dans la création de mon site
+
+
 Génération d'idées de slogans et de la gamme
 Aide à la rédaction des textes du projet.
 Support dans le processus créatif et le design.
