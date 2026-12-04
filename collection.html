@@ -13,40 +13,43 @@
 <body>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Feel Good Fashion, accueil">
-      <span class="brand-mark">FGF</span>
-      <span class="brand-name">Feel Good Fashion</span>
+      <img class="brand-symbol" src="images/figma-logo.svg" alt="">
+      <span class="brand-wordmark"><span>Feel good</span><small>fashion</small></span>
     </a>
     <nav class="main-nav" aria-label="Navigation principale">
       <a href="index.html">Accueil</a>
       <a class="active" href="collection.html" aria-current="page">Collection</a>
-      <a href="commande.html">Commande</a>
+      <a href="commande.html">Commander</a>
       <a href="apropos.html">À propos</a>
     </nav>
-    <a class="header-cta" href="commande.html">Choisir un modèle <span aria-hidden="true">↗</span></a>
   </header>
 
   <main>
-    <section class="collection-intro content-width">
-      <p class="eyebrow">Feel good at home</p>
-      <h1>Du confort, partout avec vous.</h1>
-      <p>Des ensembles faciles à porter, dans des couleurs douces qui accompagnent les moments qui comptent.</p>
-      <img src="images/collection-modeles.png" alt="Des modèles FGF portant des tenues confortables aux couleurs pastel">
-    </section>
-
-    <section class="collection-edits content-width" aria-label="Les univers de la collection">
-      <a class="collection-edit" href="commande.html#ensemble-sauge">
-        <img src="images/ensemble-sauge.png" alt="Ensemble molletonné vert sauge">
-        <span><small>À la maison</small><strong>Le confort en toute simplicité</strong><em>Voir les essentiels <b aria-hidden="true">→</b></em></span>
-      </a>
-      <a class="collection-edit" href="commande.html#ensemble-court">
-        <img src="images/looks-ensemble-court.png" alt="Ensembles courts lavande et crème">
-        <span><small>En mouvement</small><strong>Libre d’être vous-même</strong><em>Voir les ensembles <b aria-hidden="true">→</b></em></span>
-      </a>
-    </section>
-
-    <section class="collection-bottom">
-      <p>Des couleurs apaisantes. Des pièces unisexes. Votre façon de les porter.</p>
-      <a class="button button-dark" href="commande.html">Trouver votre ensemble <span aria-hidden="true">→</span></a>
+    <section class="figma-collection">
+      <p class="figma-collection-kicker">Nos nouvelles collections:</p>
+      <div class="figma-collection-grid">
+        <a class="figma-at-home" href="commande.html#ensemble-court">
+          <h1>FEEL GOOD AT HOME</h1>
+          <img src="images/figma-at-home.png" alt="Modèles portant des ensembles confortables pastel">
+        </a>
+        <div class="figma-on-the-go">
+          <h1>FEEL GOOD ON THE GO</h1>
+          <div class="figma-on-the-go-grid">
+            <a href="commande.html#ensemble-lavande">
+              <img src="images/figma-blue-set.png" alt="Ensemble bleu pâle avec chandail à capuche">
+            </a>
+            <a href="commande.html#ensemble-rose">
+              <img src="images/figma-lavender-set.png" alt="Ensemble lavande avec chandail à capuche">
+            </a>
+            <a href="commande.html#ensemble-creme">
+              <img src="images/ensemble-sport.png" alt="Ensemble sport pastel">
+            </a>
+            <a href="commande.html#ensemble-sauge">
+              <img src="images/figma-sage-set.png" alt="Ensemble vert sauge avec veston zippé">
+            </a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 

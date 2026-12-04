@@ -27,6 +27,10 @@ button, input, select { font: inherit; }
 .brand { display: inline-flex; align-items: center; gap: 13px; width: fit-content; }
 .brand-mark { font: 600 42px/0.9 var(--font-display); letter-spacing: 0; }
 .brand-name { max-width: 100px; font: 500 17px/1.05 var(--font-display); }
+.brand-symbol { width: 100px; height: 100px; object-fit: contain; }
+.brand-wordmark { display: flex; flex-direction: column; align-items: center; color: #302b27; line-height: 1; white-space: nowrap; }
+.brand-wordmark > span { font: 500 56px/0.9 var(--font-display); letter-spacing: -1.5px; }
+.brand-wordmark small { margin-top: 12px; font: 500 14px/1 var(--font-body); letter-spacing: 5px; }
 .main-nav { display: flex; align-items: center; justify-content: center; gap: clamp(24px, 4vw, 64px); }
 .main-nav a { position: relative; padding: 8px 0; color: #4e4250; font-size: 14px; }
 .main-nav a::after { position: absolute; right: 0; bottom: 1px; left: 0; height: 1px; background: currentColor; content: ''; transform: scaleX(0); transform-origin: left; transition: transform 180ms ease; }
@@ -135,6 +139,18 @@ h1, h2, h3, p { margin-top: 0; }
 .about-cta { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 76px; }
 .about-cta h2 { font-size: 42px; }
 
+.figma-collection { min-height: 1346px; padding: 84px 26px 78px; background: #f7f5f1; }
+.figma-collection-kicker { margin: 0 0 16px; font: 700 40px/1 var(--font-display); color: #000; }
+.figma-collection-grid { display: grid; grid-template-columns: 40% 60%; height: 1120px; }
+.figma-at-home, .figma-on-the-go { min-width: 0; }
+.figma-at-home { display: block; padding: 32px 34px 0 18px; }
+.figma-at-home h1, .figma-on-the-go h1 { margin: 0 0 20px; text-align: center; font: 700 38px/1 var(--font-display); letter-spacing: 0; white-space: nowrap; }
+.figma-at-home img { width: 100%; height: 1010px; object-fit: cover; object-position: center top; }
+.figma-on-the-go { padding: 32px 20px 0; }
+.figma-on-the-go-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 20px; }
+.figma-on-the-go-grid a { height: 482px; overflow: hidden; background: #fff; }
+.figma-on-the-go-grid img { width: 100%; height: 100%; object-fit: contain; }
+
 @media (max-width: 900px) {
   .site-header { grid-template-columns: 1fr auto; min-height: 112px; padding-inline: 32px; }
   .main-nav { grid-column: 1 / -1; grid-row: 2; justify-content: start; gap: 28px; }
@@ -150,14 +166,24 @@ h1, h2, h3, p { margin-top: 0; }
   .about-hero { gap: 6%; }
   .about-copy h1 { font-size: 58px; }
   .site-footer { grid-template-columns: 1fr 1fr; padding-inline: 32px; }
+  .figma-collection { min-height: 0; padding: 55px 20px 50px; }
+  .figma-collection-kicker { font-size: 28px; }
+  .figma-collection-grid { grid-template-columns: 1fr; height: auto; }
+  .figma-at-home { padding: 20px 0 42px; }
+  .figma-at-home img { height: auto; aspect-ratio: 881 / 587; }
+  .figma-at-home h1, .figma-on-the-go h1 { font-size: 30px; }
+  .figma-on-the-go { padding: 0; }
+  .figma-on-the-go-grid { gap: 12px; }
+  .figma-on-the-go-grid a { height: auto; aspect-ratio: 570 / 532; }
 }
 
 @media (max-width: 600px) {
   body { font-size: 15px; }
   .site-header { min-height: 0; grid-template-columns: 1fr auto; gap: 12px; padding: 17px 20px 14px; }
   .brand { gap: 9px; }
-  .brand-mark { font-size: 35px; }
-  .brand-name { font-size: 15px; }
+  .brand-symbol { width: 64px; height: 64px; }
+  .brand-wordmark > span { font-size: 34px; }
+  .brand-wordmark small { margin-top: 7px; font-size: 9px; letter-spacing: 3px; }
   .main-nav { gap: 22px; }
   .main-nav a { font-size: 12px; }
   .header-cta { max-width: 130px; font-size: 11px; text-align: right; }
