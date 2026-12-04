@@ -56,17 +56,36 @@ Conception de l'interface utilisateur
 Prompts utilisés sur Figma:
 
 1. Peut tu me generer un logo pour ma page de vêtement svp
+
 2.Il faut que ça rentre sur mon header de 2227 x 154
+
 3.Crée moi une belle introduction sur ma page d'acceuil pour ma marque de vêtements crée en collaboration avec Darla
+
 4.en gardant le header et footer crée deux autre page pour commande et à propos
+
+5.aligne bien les images et crée des espace pour dire genre ahceter maintenat et garde de lespace pour que je puisse rajouter de prix et met le meme fond que le autres
+
+6.raligne avec la nouvelle image et inscrit quil y a plusieurs couleur pour les differend modle
+
+7.non rajoute un truc qui va me permettre de cliquer et d'avoir les differente coueurs : rose pale, bleu pale, creme, vert sage, lila
+
+8.modifie les prix pour premier en vert : 70, mauve : 90 , les ensembl short 60, creme : 75, rose 80
+
+9.rédige moi une page à propos qui décrit un peu l'objectif de la marque qui est de  promouvoir le bien-être, la confiance en soi et l'expression de soi, L'objectif est d'apporter un sourire aux gens et de contribuer, à notre manière, à sensibiliser à l'importance de la santé mentale. L'idée vient d'une rencontre entre Wesley et Darla, deux étudiants du Cegep Marie-Victorin dépassés par la pression de la fin de session.
 
 Prompts utilisés sur Copilot:
 1.crée moi un fond pour mon site web de marque qui s'appel Feel Good Fashion
+
 2.j'ai besoin d'une image qui match avec mon header et pied de page violet/lila
+
 3.la marque est unisex, il y a trop de violet il faut que le fond soit plaisant a l'oeil et reposant change d'image de fond rend ça moins surchargée
+
 4.Crée moi des vêtements haut et bas de style loungewear et sportwear unisex en images séparer pour ma marque feel good fashion , couleurs calmes et appaisante , qui promouvoie le bien être et la confiance en soi
+
 5.crée moi des vêtements de style loungewear et sportwear unisexe avec des couleurs calmes et appaisante; pas de couleurs trop sombre
+
 6.crée des image sur vetement couleurs accepté: lavande douce,vert sauge,crème , les autres c’est trop dépressif prend genre baby blue ou rose pale
+
 
 Génération d'idées de slogans et de la gamme
 Aide à la rédaction des textes du projet.
